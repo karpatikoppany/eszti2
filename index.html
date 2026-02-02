@@ -1,0 +1,104 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Valentin történet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sparkle" aria-hidden="true"></div>
+  <div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+  <!-- FULL PAGE SLIDER (minden együtt csúszik) -->
+  <div class="page-viewport" id="pageViewport">
+    <div class="page-track" id="pageTrack">
+
+      <!-- PAGE A -->
+      <section class="page" id="pageA" aria-live="polite">
+        <main class="card">
+          <svg class="corner-heart tl" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 21s-7-4.6-9.5-8.8C.5 8.5 2.6 5.5 6 5.2c1.9-.2 3.2.8 4 2 0 0 1.3-2.2 4-2 3.4.3 5.5 3.3 3.5 7C19 16.4 12 21 12 21Z" fill="#ff3b8d"/>
+          </svg>
+          <svg class="corner-heart br" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 21s-7-4.6-9.5-8.8C.5 8.5 2.6 5.5 6 5.2c1.9-.2 3.2.8 4 2 0 0 1.3-2.2 4-2 3.4.3 5.5 3.3 3.5 7C19 16.4 12 21 12 21Z" fill="#ff3b8d"/>
+          </svg>
+
+          <div class="pill">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="badgeText" id="badgeTextA"></span>
+          </div>
+
+          <h1 class="title" id="titleA"></h1>
+          <p class="text" id="textA"></p>
+
+          <div class="footer">
+            <div class="progress" id="progressA"></div>
+
+            <button class="nextBtn" id="nextBtnA" type="button">
+              Tovább
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hint">Space/Enter = tovább</div>
+        </main>
+      </section>
+
+      <!-- PAGE B -->
+      <section class="page" id="pageB" aria-live="polite">
+        <main class="card">
+          <svg class="corner-heart tl" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 21s-7-4.6-9.5-8.8C.5 8.5 2.6 5.5 6 5.2c1.9-.2 3.2.8 4 2 0 0 1.3-2.2 4-2 3.4.3 5.5 3.3 3.5 7C19 16.4 12 21 12 21Z" fill="#ff3b8d"/>
+          </svg>
+          <svg class="corner-heart br" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 21s-7-4.6-9.5-8.8C.5 8.5 2.6 5.5 6 5.2c1.9-.2 3.2.8 4 2 0 0 1.3-2.2 4-2 3.4.3 5.5 3.3 3.5 7C19 16.4 12 21 12 21Z" fill="#ff3b8d"/>
+          </svg>
+
+          <div class="pill">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="badgeText" id="badgeTextB"></span>
+          </div>
+
+          <h1 class="title" id="titleB"></h1>
+          <p class="text" id="textB"></p>
+
+          <div class="footer">
+            <div class="progress" id="progressB"></div>
+
+            <button class="nextBtn" id="nextBtnB" type="button">
+              Tovább
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hint">Tipp: Space vagy Enter = tovább</div>
+        </main>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- LENTRŐL FELJÖVŐ “KÉRDÉS” OLDAL -->
+  <div class="question-overlay" id="questionOverlay" aria-hidden="true">
+    <div class="question-card" role="dialog" aria-modal="true" aria-labelledby="questionTitle">
+      <div class="question-badge" id="questionBadge">Na de térjünk a lényegre… 💘</div>
+      <h1 class="question-title" id="questionTitle">Leszel a Valentinom?</h1>
+
+      <div class="question-actions" id="questionActions">
+        <button class="choiceBtn yes" id="yesBtn" type="button">Igen</button>
+        <button class="choiceBtn no" id="noBtn" type="button">Nem</button>
+      </div>
+
+      <div class="question-note" id="questionNote"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
